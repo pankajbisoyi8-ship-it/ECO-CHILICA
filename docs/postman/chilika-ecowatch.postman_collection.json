@@ -1,0 +1,184 @@
+{
+  "info": {
+    "name": "Chilika EcoWatch API v1",
+    "_postman_id": "chilika-ecowatch-api-v1",
+    "description": "Complete API collection for Chilika EcoWatch backend (http://localhost:5000/api/v1).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000/api/v1" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health & Public Stats",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+        },
+        {
+          "name": "Public Stats",
+          "request": { "method": "GET", "url": "{{baseUrl}}/stats/public" }
+        },
+        {
+          "name": "Report Categories",
+          "request": { "method": "GET", "url": "{{baseUrl}}/report-categories" }
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login (Admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const json = pm.response.json();",
+                  "if (json.data && json.data.token) { pm.collectionVariables.set('token', json.data.token); }"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@chilika.gov.in\",\n  \"password\": \"ChangeMe123!\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Current User (/me)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/auth/me"
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "item": [
+        {
+          "name": "Submit Public Report (multipart)",
+          "request": {
+            "method": "POST",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "categoryId", "value": "1", "type": "text" },
+                { "key": "description", "value": "Plastic bottles collected along Satapada shoreline.", "type": "text" },
+                { "key": "latitude", "value": "19.6742", "type": "text" },
+                { "key": "longitude", "value": "85.4281", "type": "text" },
+                { "key": "locationName", "value": "Satapada jetty", "type": "text" },
+                { "key": "website", "value": "", "type": "text" }
+              ]
+            },
+            "url": "{{baseUrl}}/reports"
+          }
+        },
+        {
+          "name": "List Public Reports",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/public?limit=100" }
+        },
+        {
+          "name": "Track Report by Code",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/track/CHK-2026-0014" }
+        },
+        {
+          "name": "Admin List Reports",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/reports?page=1&limit=20"
+          }
+        },
+        {
+          "name": "Admin Report Stats",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/reports/stats"
+          }
+        },
+        {
+          "name": "Update Report Status",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{token}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"verified\",\n  \"severity\": \"medium\",\n  \"note\": \"Verified with field team.\"\n}"
+            },
+            "url": "{{baseUrl}}/reports/1/status"
+          }
+        },
+        {
+          "name": "Export Reports CSV (Admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/reports/export"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users (Admin)",
+      "item": [
+        {
+          "name": "List Users",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+            "url": "{{baseUrl}}/users"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Explore & Gallery",
+      "item": [
+        { "name": "Locations", "request": { "method": "GET", "url": "{{baseUrl}}/locations" } },
+        { "name": "Species", "request": { "method": "GET", "url": "{{baseUrl}}/species" } },
+        { "name": "Listings", "request": { "method": "GET", "url": "{{baseUrl}}/listings" } },
+        { "name": "Guidelines", "request": { "method": "GET", "url": "{{baseUrl}}/guidelines" } },
+        { "name": "Gallery Photos", "request": { "method": "GET", "url": "{{baseUrl}}/gallery" } }
+      ]
+    },
+    {
+      "name": "Water Quality",
+      "item": [
+        { "name": "Stations", "request": { "method": "GET", "url": "{{baseUrl}}/water/stations" } },
+        { "name": "Station Readings History", "request": { "method": "GET", "url": "{{baseUrl}}/water/stations/1/readings" } },
+        {
+          "name": "IoT Ingest (Reserved - 501)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{}" },
+            "url": "{{baseUrl}}/water/readings/ingest"
+          }
+        }
+      ]
+    }
+  ]
+}

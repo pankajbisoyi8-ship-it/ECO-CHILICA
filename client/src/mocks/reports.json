@@ -1,0 +1,237 @@
+[
+  {
+    "id": 14,
+    "referenceCode": "CHK-2026-0014",
+    "categoryId": 1,
+    "category": {
+      "id": 1,
+      "nameEn": "Plastic waste",
+      "nameOr": "ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟବସ୍ତୁ",
+      "icon": "Trash2"
+    },
+    "description": "Heavy accumulation of non-biodegradable single-use plastic bottles and polythene bags discarded around the main passenger boat jetty. Poses acute ingestion hazard for local waterfowl.",
+    "latitude": 19.6685,
+    "longitude": 85.4365,
+    "locationName": "Satapada Jetty Shoreline",
+    "status": "in_progress",
+    "severity": "medium",
+    "photos": [
+      "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1621451537084-482c73073a0f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-11-04T07:15:00.000Z",
+    "updatedAt": "2026-11-05T09:30:00.000Z",
+    "reporterName": "Debasis Mohapatra",
+    "reporterContact": "+91 94371 11223",
+    "adminNote": "Notified Satapada Notified Area Council and local boat association cleanup team.",
+    "handledBy": { "id": 2, "name": "Verifier S. Das" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Verifier S. Das", "note": "Verified with Satapada field staff. Genuine hazard.", "changedAt": "2026-11-04T10:00:00.000Z" },
+      { "oldStatus": "verified", "newStatus": "in_progress", "changedBy": "Verifier S. Das", "note": "Cleanup drive organized for Saturday.", "changedAt": "2026-11-05T09:30:00.000Z" }
+    ]
+  },
+  {
+    "id": 13,
+    "referenceCode": "CHK-2026-0013",
+    "categoryId": 4,
+    "category": {
+      "id": 4,
+      "nameEn": "Illegal fishing / encroachment",
+      "nameOr": "ବେଆଇନ ମାଛ ଧରା / ଜବରଦଖଲ",
+      "icon": "AlertTriangle"
+    },
+    "description": "Unauthorized fine-mesh mosquito nets (zero-nets) fixed along the Nalabana sanctuary buffer boundary channel, trapping juvenile shrimp and fingerlings.",
+    "latitude": 19.7088,
+    "longitude": 85.2954,
+    "locationName": "Nalabana Sanctuary North Channel",
+    "status": "verified",
+    "severity": "high",
+    "photos": [
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-11-05T06:45:00.000Z",
+    "updatedAt": "2026-11-05T14:20:00.000Z",
+    "reporterName": "Bikash Behera",
+    "reporterContact": "bikash.wildlife@gmail.com",
+    "adminNote": "Patrol boat alerted. Forest department anti-poaching squad dispatched.",
+    "handledBy": { "id": 1, "name": "Admin Dr. Rout" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Admin Dr. Rout", "note": "High severity due to Ramsar wetland core boundary violation.", "changedAt": "2026-11-05T14:20:00.000Z" }
+    ]
+  },
+  {
+    "id": 12,
+    "referenceCode": "CHK-2026-0012",
+    "categoryId": 2,
+    "category": {
+      "id": 2,
+      "nameEn": "Water pollution",
+      "nameOr": "ଜଳ ପ୍ରଦୂଷଣ",
+      "icon": "Droplets"
+    },
+    "description": "Fuel and engine lubricant sheen visible on water surface around tourist ferry boarding docks at Barkul.",
+    "latitude": 19.7050,
+    "longitude": 85.1890,
+    "locationName": "Barkul Tourism Jetty",
+    "status": "resolved",
+    "severity": "low",
+    "photos": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-10-28T09:00:00.000Z",
+    "updatedAt": "2026-10-31T16:00:00.000Z",
+    "reporterName": "Subrat Nayak",
+    "reporterContact": "+91 98610 99887",
+    "adminNote": "Defective generator fuel line repaired by OTDC mechanics. Absorbent pads applied.",
+    "handledBy": { "id": 2, "name": "Verifier S. Das" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Verifier S. Das", "note": "Confirmed sheen from commercial ferry.", "changedAt": "2026-10-28T11:00:00.000Z" },
+      { "oldStatus": "verified", "newStatus": "in_progress", "changedBy": "Verifier S. Das", "note": "Notice served to vessel owner.", "changedAt": "2026-10-29T10:00:00.000Z" },
+      { "oldStatus": "in_progress", "newStatus": "resolved", "changedBy": "Verifier S. Das", "note": "Repaired and fuel containment certified.", "changedAt": "2026-10-31T16:00:00.000Z" }
+    ]
+  },
+  {
+    "id": 11,
+    "referenceCode": "CHK-2026-0011",
+    "categoryId": 5,
+    "category": {
+      "id": 5,
+      "nameEn": "Invasive weeds",
+      "nameOr": "ଦଳ / ଅନାବନା ଘାସ ବୃଦ୍ଧି",
+      "icon": "Leaf"
+    },
+    "description": "Dense mats of Eichhornia crassipes (water hyacinth) clogging the narrow navigation channel between Mangalajodi marsh and the lake body.",
+    "latitude": 19.8920,
+    "longitude": 85.4420,
+    "locationName": "Mangalajodi Outfall Channel",
+    "status": "in_progress",
+    "severity": "medium",
+    "photos": [
+      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-11-01T08:30:00.000Z",
+    "updatedAt": "2026-11-03T11:15:00.000Z",
+    "reporterName": "Chitta Ranjan Jena",
+    "reporterContact": "+91 94372 33445",
+    "adminNote": "Mechanical weed harvester scheduled for clearing next week.",
+    "handledBy": { "id": 1, "name": "Admin Dr. Rout" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Admin Dr. Rout", "note": "Verified by CDA engineering wing.", "changedAt": "2026-11-02T09:00:00.000Z" },
+      { "oldStatus": "verified", "newStatus": "in_progress", "changedBy": "Admin Dr. Rout", "note": "Weed harvester deployed.", "changedAt": "2026-11-03T11:15:00.000Z" }
+    ]
+  },
+  {
+    "id": 10,
+    "referenceCode": "CHK-2026-0010",
+    "categoryId": 6,
+    "category": {
+      "id": 6,
+      "nameEn": "Wildlife sighting",
+      "nameOr": "ବନ୍ୟଜନ୍ତୁ ଦର୍ଶନ / ସହାୟତା",
+      "icon": "Compass"
+    },
+    "description": "Pod of three Irrawaddy dolphins spotted swimming close to sand spit near sea mouth. One juvenile appeared distressed near a loose mooring rope.",
+    "latitude": 19.6450,
+    "longitude": 85.4900,
+    "locationName": "Chilika Sea Mouth (Mugger Mukh)",
+    "status": "resolved",
+    "severity": "high",
+    "photos": [
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-10-24T10:20:00.000Z",
+    "updatedAt": "2026-10-24T15:45:00.000Z",
+    "reporterName": "Kailash Pradhan",
+    "reporterContact": "+91 94380 55667",
+    "adminNote": "CDA rescue team promptly arrived and retrieved the submerged loose rope. All dolphins safe.",
+    "handledBy": { "id": 2, "name": "Verifier S. Das" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Verifier S. Das", "note": "Immediate rescue dispatched.", "changedAt": "2026-10-24T11:00:00.000Z" },
+      { "oldStatus": "verified", "newStatus": "resolved", "changedBy": "Verifier S. Das", "note": "Rope cleared, dolphins monitored swimming freely.", "changedAt": "2026-10-24T15:45:00.000Z" }
+    ]
+  },
+  {
+    "id": 9,
+    "referenceCode": "CHK-2026-0009",
+    "categoryId": 3,
+    "category": {
+      "id": 3,
+      "nameEn": "Fish mortality",
+      "nameOr": "ମାଛ ମଡ଼କ",
+      "icon": "FishOff"
+    },
+    "description": "Around 50 juvenile mullets floating belly-up in shallow cove near Kalijai island after sudden drop in salinity and high temperature.",
+    "latitude": 19.6395,
+    "longitude": 85.3190,
+    "locationName": "Kalijai East Cove",
+    "status": "resolved",
+    "severity": "medium",
+    "photos": [
+      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-10-15T08:00:00.000Z",
+    "updatedAt": "2026-10-18T14:00:00.000Z",
+    "reporterName": "Pabitra Jena",
+    "reporterContact": "+91 98613 44556",
+    "adminNote": "Water sample taken. Dissolved oxygen was localized low. No chemical toxicity found.",
+    "handledBy": { "id": 1, "name": "Admin Dr. Rout" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "verified", "changedBy": "Admin Dr. Rout", "note": "Biologist team collected water & fish tissue sample.", "changedAt": "2026-10-15T10:30:00.000Z" },
+      { "oldStatus": "verified", "newStatus": "resolved", "changedBy": "Admin Dr. Rout", "note": "Report concluded localized hypoxia, normal now.", "changedAt": "2026-10-18T14:00:00.000Z" }
+    ]
+  },
+  {
+    "id": 8,
+    "referenceCode": "CHK-2026-0008",
+    "categoryId": 1,
+    "category": {
+      "id": 1,
+      "nameEn": "Plastic waste",
+      "nameOr": "ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟବସ୍ତୁ",
+      "icon": "Trash2"
+    },
+    "description": "Broken plastic crates and discarded nylon fishing threads dumped along Rambha shoreline walkway.",
+    "latitude": 19.5180,
+    "longitude": 85.1045,
+    "locationName": "Rambha Tourist Promenade",
+    "status": "pending",
+    "severity": "low",
+    "photos": [
+      "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=800&q=80"
+    ],
+    "createdAt": "2026-11-06T11:45:00.000Z",
+    "updatedAt": "2026-11-06T11:45:00.000Z",
+    "reporterName": "Sunil Patra",
+    "reporterContact": "+91 94378 12345",
+    "adminNote": "",
+    "handledBy": null,
+    "statusLog": []
+  },
+  {
+    "id": 7,
+    "referenceCode": "CHK-2026-0007",
+    "categoryId": 7,
+    "category": {
+      "id": 7,
+      "nameEn": "Other environmental concern",
+      "nameOr": "ଅନ୍ୟାନ୍ୟ ପରିବେଶ ସମସ୍ୟା",
+      "icon": "HelpCircle"
+    },
+    "description": "Testing report form submission with duplicate test image.",
+    "latitude": 19.7480,
+    "longitude": 85.2020,
+    "locationName": "Balugaon",
+    "status": "rejected",
+    "severity": "low",
+    "photos": [],
+    "createdAt": "2026-10-10T14:00:00.000Z",
+    "updatedAt": "2026-10-10T15:30:00.000Z",
+    "reporterName": "Tester",
+    "reporterContact": "test@example.com",
+    "adminNote": "Spam / test entry.",
+    "handledBy": { "id": 1, "name": "Admin Dr. Rout" },
+    "statusLog": [
+      { "oldStatus": "pending", "newStatus": "rejected", "changedBy": "Admin Dr. Rout", "note": "Spam test submission", "changedAt": "2026-10-10T15:30:00.000Z" }
+    ]
+  }
+]

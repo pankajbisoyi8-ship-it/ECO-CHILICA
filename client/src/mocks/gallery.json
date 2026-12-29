@@ -1,0 +1,1282 @@
+﻿[
+    {
+        "id":  1,
+        "key":  "chilika-pelicans-poles",
+        "category":  "lake",
+        "titleEn":  "Pelicans Perched on Wooden Lagoon Poles",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬•à¬¾à¬  à¬–à­à¬£à­à¬Ÿà¬°à­‡ à¬ªà­‡à¬²à¬¿à¬•à¬¾à¬¨à­ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Nalabana \u0026 Satapada, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£ à¬“ à¬¸à¬¾à¬¤à¬ªà¬¡à¬¼à¬¾, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Spot-billed pelicans resting calmly on traditional wooden fishing stakes across the tranquil morning waters of Chilika Lagoon.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬¸à¬•à¬¾à¬³ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬°à­‡ à¬•à¬¾à¬  à¬–à­à¬£à­à¬Ÿ à¬‰à¬ªà¬°à­‡ à¬¬à¬¿à¬¶à­à¬°à¬¾à¬® à¬¨à­‡à¬‰à¬¥à¬¿à¬¬à¬¾ à¬ªà­‡à¬²à¬¿à¬•à¬¾à¬¨à­ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-pelicans-poles.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Pelicans",
+                     "Chilika Lake",
+                     "Birds \u0026 Lakes"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  2,
+        "key":  "chilika-flamingos-sunrise",
+        "category":  "lake",
+        "titleEn":  "Greater Flamingos at Golden Sunrise",
+        "titleOr":  "à¬¸à­‚à¬°à­à¬¯à­à­Ÿà­‹à¬¦à­Ÿ à¬¬à­‡à¬³à­‡ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Nalabana Bird Sanctuary, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£ à¬ªà¬•à­à¬·à­€ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿ, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Greater Flamingos spreading their crimson-edged wings in the warm dawn light of Nalabana Sanctuary.",
+        "descriptionOr":  "à¬¨à¬³à¬¬à¬£ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿà¬° à¬¸à¬•à¬¾à¬³ à¬†à¬²à­‹à¬•à¬°à­‡ à¬¡à­‡à¬£à¬¾ à¬®à­‡à¬²à¬¾à¬‡à¬¥à¬¿à¬¬à¬¾ à¬¸à­à¬¨à­à¬¦à¬° à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-flamingos-sunrise.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Flamingos",
+                     "Nalabana",
+                     "Sunrise"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "December to February"
+    },
+    {
+        "id":  3,
+        "key":  "chilika-flamingos-flight",
+        "category":  "lake",
+        "titleEn":  "Flamingos Soaring Over Chilika Waters",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬†à¬•à¬¾à¬¶à¬°à­‡ à¬‰à¬¡à¬¼à¬¨à­à¬¤à¬¾ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬¦à¬³",
+        "locationEn":  "Central Chilika Lagoon",
+        "locationOr":  "à¬®à¬§à­à­Ÿ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "A sweeping flock of migratory flamingos taking flight above shallow brackish waters teeming with winter waterfowl.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬° à¬…à¬—à¬­à­€à¬° à¬œà¬³à¬°à¬¾à¬¶à¬¿ à¬‰à¬ªà¬°à­‡ à¬‰à¬¡à¬¼à­à¬¥à¬¿à¬¬à¬¾ à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬ªà¬•à­à¬·à­€ à¬¦à¬³à¥¤",
+        "imageUrl":  "/images/gallery/chilika-flamingos-flight.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Flamingos",
+                     "Flight",
+                     "Migratory Birds"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "December to February"
+    },
+    {
+        "id":  4,
+        "key":  "chilika-sunset-boat",
+        "category":  "lake",
+        "titleEn":  "Sunset Country Boat \u0026 Bamboo Traps",
+        "titleOr":  "à¬¸à­‚à¬°à­à¬¯à­à­Ÿà¬¾à¬¸à­à¬¤ à¬¬à­‡à¬³à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¡à¬™à­à¬—à¬¾",
+        "locationEn":  "Barkul \u0026 Balugaon, Chilika",
+        "locationOr":  "à¬¬à¬¡à¬¼à¬•à­à¬³ à¬“ à¬¬à¬¾à¬²à­à¬—à¬¾à¬, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "A lone traditional boat gliding past bamboo fish enclosures under a glowing amber Chilika sunset.",
+        "descriptionOr":  "à¬¸à­à¬¬à¬°à­à¬£à­à¬£ à¬¸à­‚à¬°à­à¬¯à­à­Ÿà¬¾à¬¸à­à¬¤ à¬¤à¬³à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬°à­‡ à¬­à¬¾à¬¸à­à¬¥à¬¿à¬¬à¬¾ à¬ªà¬¾à¬°à¬®à­à¬ªà¬°à¬¿à¬• à¬¡à¬™à­à¬—à¬¾à¥¤",
+        "imageUrl":  "/images/gallery/chilika-sunset-boat.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Sunset",
+                     "Lagoon",
+                     "Traditional Boat"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  5,
+        "key":  "chilika-dusk-boats",
+        "category":  "lake",
+        "titleEn":  "Twilight Fishing Boats on Chilika",
+        "titleOr":  "à¬¸à¬¨à­à¬§à­à­Ÿà¬¾ à¬¬à­‡à¬³à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬®à¬¾à¬›à¬§à¬°à¬¾ à¬¡à¬™à­à¬—à¬¾",
+        "locationEn":  "Rambha \u0026 Southern Chilika",
+        "locationOr":  "à¬°à¬®à­à¬­à¬¾, à¬¦à¬•à­à¬·à¬¿à¬£ à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Artisanal wooden boats anchored across still pink-hued waters at dusk with Eastern Ghats hills on the horizon.",
+        "descriptionOr":  "à¬¸à¬¨à­à¬§à­à­Ÿà¬¾à¬° à¬—à­‹à¬²à¬¾à¬ªà­€ à¬†à¬•à¬¾à¬¶ à¬¤à¬³à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬°à­‡ à¬¥à¬¿à¬¬à¬¾ à¬®à¬¾à¬›à¬§à¬°à¬¾ à¬¡à¬™à­à¬—à¬¾à¥¤",
+        "imageUrl":  "/images/gallery/chilika-dusk-boats.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Twilight",
+                     "Boats",
+                     "Chilika Lake"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  6,
+        "key":  "chilika-waterbird-flight",
+        "category":  "lake",
+        "titleEn":  "Waterbird Lifting Off Over Lily Pads",
+        "titleOr":  "à¬•à¬‡à¬ à¬«à­à¬² à¬‰à¬ªà¬°à­ à¬‰à¬¡à¬¼à­à¬¥à¬¿à¬¬à¬¾ à¬œà¬³à¬šà¬° à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Mangalajodi Wetlands, Khordha",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬†à¬°à­à¬¦à­à¬°à¬­à­‚à¬®à¬¿, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾",
+        "descriptionEn":  "A wetland waterbird skimming the surface of Mangalajodi\u0027s lotus and water-lily marshes.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬•à¬‡à¬ à¬«à­à¬² à¬œà¬³à¬°à¬¾à¬¶à¬¿ à¬‰à¬ªà¬°à­ à¬‰à¬¡à¬¼à¬¿à¬¯à¬¾à¬‰à¬¥à¬¿à¬¬à¬¾ à¬œà¬³à¬šà¬° à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-waterbird-flight.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Mangalajodi",
+                     "Wetlands",
+                     "Waterbird"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  7,
+        "key":  "chilika-storks-boat",
+        "category":  "lake",
+        "titleEn":  "Openbill Storks on Wooden Boat at Dawn",
+        "titleOr":  "à¬¸à¬•à¬¾à¬³ à¬¡à¬™à­à¬—à¬¾ à¬‰à¬ªà¬°à­‡ à¬—à­‡à¬£à­à¬¡à¬¾à¬³à¬¿à¬† à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Mangalajodi, Northern Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Asian Openbill storks perched on a quiet wooden fishing boat silhouetted against the morning lagoon.",
+        "descriptionOr":  "à¬¸à¬•à¬¾à¬³à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬°à­‡ à¬¡à¬™à­à¬—à¬¾ à¬‰à¬ªà¬°à­‡ à¬¬à¬¸à¬¿à¬¥à¬¿à¬¬à¬¾ à¬—à­‡à¬£à­à¬¡à¬¾à¬³à¬¿à¬† à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-storks-boat.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Storks",
+                     "Mangalajodi",
+                     "Dawn"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  8,
+        "key":  "mangalajodi-migratory-birds",
+        "category":  "lake",
+        "titleEn":  "Northern Pintails at Mangalajodi",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­‡ à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬ªà¬•à­à¬·à­€ à¬¸à¬®à¬¾à¬—à¬®",
+        "locationEn":  "Mangalajodi Bird Sanctuary, Khordha",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬ªà¬•à­à¬·à­€ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿ, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾",
+        "descriptionEn":  "Wintering Northern Pintails gathering across the shallow reed wetlands of Mangalajodi.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬°à­‡ à¬¶à­€à¬¤à¬¦à¬¿à¬¨à¬¿à¬† à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/mangalajodi-birds.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Northern Pintail",
+                     "Mangalajodi",
+                     "Wetlands"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  9,
+        "key":  "nalabana-flamingos",
+        "category":  "lake",
+        "titleEn":  "Migratory Flamingos at Nalabana",
+        "titleOr":  "à¬¨à¬³à¬¬à¬£à¬°à­‡ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Nalabana Bird Sanctuary, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£ à¬ªà¬•à­à¬·à­€ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿ, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Flamingos wading across the shallow brackish mudflats of Nalabana Island.",
+        "descriptionOr":  "à¬¨à¬³à¬¬à¬£ à¬¦à­à­±à­€à¬ªà¬° à¬…à¬—à¬­à­€à¬° à¬œà¬³à¬°à­‡ à¬¬à¬¿à¬šà¬°à¬£ à¬•à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹à¥¤",
+        "imageUrl":  "/images/gallery/nalabana-flamingos.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Flamingos",
+                     "Nalabana",
+                     "Ramsar Site"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "December to February"
+    },
+    {
+        "id":  10,
+        "key":  "mangalajodi-wetlands",
+        "category":  "lake",
+        "titleEn":  "Mangalajodi Marshlands \u0026 Country Boats",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬†à¬°à­à¬¦à­à¬°à¬­à­‚à¬®à¬¿ à¬“ à¬¡à¬™à­à¬—à¬¾",
+        "locationEn":  "Mangalajodi, Northern Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Peaceful wooden boats gliding through the reed channels of Mangalajodi at dawn.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬¨à¬³ à¬¬à¬£ à¬®à¬§à­à­Ÿà¬°à­‡ à¬•à¬¾à¬  à¬¡à¬™à­à¬—à¬¾à¥¤",
+        "imageUrl":  "/images/gallery/mangalajodi-wetland.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Mangalajodi",
+                     "Wetlands",
+                     "Boating"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to March"
+    },
+    {
+        "id":  11,
+        "key":  "satapada-estuary",
+        "category":  "lake",
+        "titleEn":  "Satapada Lagoon \u0026 Dolphin Habitat",
+        "titleOr":  "à¬¸à¬¾à¬¤à¬ªà¬¡à¬¼à¬¾ à¬®à­à¬¹à¬¾à¬£ à¬“ à¬¡à¬²à¬«à¬¿à¬¨à­ à¬…à¬žà­à¬šà¬³",
+        "locationEn":  "Satapada, Puri District",
+        "locationOr":  "à¬¸à¬¾à¬¤à¬ªà¬¡à¬¼à¬¾, à¬ªà­à¬°à­€ à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "Expansive brackish waters at Satapada where Chilika meets the Bay of Bengal.",
+        "descriptionOr":  "à¬¸à¬¾à¬¤à¬ªà¬¡à¬¼à¬¾à¬°à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬“ à¬¸à¬®à­à¬¦à­à¬°à¬° à¬®à¬¿à¬³à¬¨à¬¸à­à¬¥à¬³à¥¤",
+        "imageUrl":  "/images/gallery/satapada-estuary.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Satapada",
+                     "Estuary",
+                     "Lagoon"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  12,
+        "key":  "chilika-dawn-waters",
+        "category":  "lake",
+        "titleEn":  "Chilika Lagoon \u0026 Fishing Boats",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬“ à¬®à¬¤à­à¬¸à­à­Ÿà¬œà­€à¬¬à­€ à¬¡à¬™à­à¬—à¬¾",
+        "locationEn":  "Barkul Sector, Khordha",
+        "locationOr":  "à¬¬à¬¡à¬¼à¬•à­à¬³, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾ à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "Calm morning waters across Chilika Lake dotted with traditional fishing boats.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬¸à¬•à¬¾à¬³ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¥¤",
+        "imageUrl":  "/images/gallery/chilika-dawn.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Chilika Lake",
+                     "Barkul",
+                     "Sunrise"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  13,
+        "key":  "rambha-bay-waters",
+        "category":  "lake",
+        "titleEn":  "Rambha Bay \u0026 Island Hills",
+        "titleOr":  "à¬°à¬®à­à¬­à¬¾ à¬‰à¬ªà¬¸à¬¾à¬—à¬° à¬“ à¬¦à­à­±à­€à¬ªà¬®à¬¾à¬³à¬¾",
+        "locationEn":  "Rambha, Ganjam District",
+        "locationOr":  "à¬°à¬®à­à¬­à¬¾, à¬—à¬žà­à¬œà¬¾à¬® à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "The southern expanse of Chilika Lagoon at Rambha framed by the Eastern Ghats.",
+        "descriptionOr":  "à¬ªà­‚à¬°à­à¬¬à¬˜à¬¾à¬Ÿ à¬ªà¬°à­à¬¬à¬¤à¬®à¬¾à¬³à¬¾ à¬˜à­‡à¬°à¬¾ à¬°à¬®à­à¬­à¬¾ à¬‰à¬ªà¬¸à¬¾à¬—à¬°à¥¤",
+        "imageUrl":  "/images/gallery/rambha-bay.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Rambha Bay",
+                     "Ganjam",
+                     "Lagoon"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to March"
+    },
+    {
+        "id":  14,
+        "key":  "lesser-flamingos-chilika",
+        "category":  "lake",
+        "titleEn":  "Lesser Flamingos Wading in Chilika",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬›à­‹à¬Ÿ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Nalabana Sanctuary, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿ, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Lesser Flamingos feeding in shallow lagoon waters during peak winter migration.",
+        "descriptionOr":  "à¬¶à­€à¬¤ à¬‹à¬¤à­à¬°à­‡ à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬–à¬¾à¬¦à­à­Ÿ à¬–à­‹à¬œà­à¬¥à¬¿à¬¬à¬¾ à¬«à­à¬²à­‡à¬®à¬¿à¬™à­à¬—à­‹à¥¤",
+        "imageUrl":  "/images/gallery/lesser-flamingos.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Lesser Flamingo",
+                     "Nalabana",
+                     "Birds"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "December to February"
+    },
+    {
+        "id":  15,
+        "key":  "brown-headed-gull-chilika",
+        "category":  "lake",
+        "titleEn":  "Brown-headed Gull Over Chilika",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬¬à¬¾à¬¦à¬¾à¬®à­€-à¬®à­à¬£à­à¬¡ à¬—à¬²à­ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Satapada \u0026 Nalabana, Chilika",
+        "locationOr":  "à¬¸à¬¾à¬¤à¬ªà¬¡à¬¼à¬¾ à¬“ à¬¨à¬³à¬¬à¬£, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "A Brown-headed Gull photographed along the brackish waters of Chilika Lagoon.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬°à­‡ à¬¬à¬¾à¬¦à¬¾à¬®à­€-à¬®à­à¬£à­à¬¡ à¬—à¬²à­ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/brown-headed-gull.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Gull",
+                     "Chilika",
+                     "Waterbird"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  16,
+        "key":  "sanderlings-chilika",
+        "category":  "lake",
+        "titleEn":  "Sanderlings on Chilika Sandbars",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¬à¬¾à¬²à­à¬•à¬¾ à¬¶à¬¯à­à­Ÿà¬¾à¬°à­‡ à¬¸à¬¾à¬£à­à¬¡à¬°à¬²à¬¿à¬™à­à¬— à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Nalabana Mudflats, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Small shorebird Sanderlings foraging along the tidal edges of Chilika.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬•à­‚à¬³à¬°à­‡ à¬¬à¬¿à¬šà¬°à¬£ à¬•à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬¸à¬¾à¬£à­à¬¡à¬°à¬²à¬¿à¬™à­à¬— à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/sanderlings-chilika.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Sanderling",
+                     "Shorebird",
+                     "Chilika"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  17,
+        "key":  "terek-sandpiper-chilika",
+        "category":  "lake",
+        "titleEn":  "Terek Sandpiper at Chilika",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬Ÿà­‡à¬°à­‡à¬•à­ à¬¸à¬¾à¬£à­à¬¡à¬ªà¬¾à¬‡à¬ªà¬°à­",
+        "locationEn":  "Chilika Lake Mudflats",
+        "locationOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬‰à¬ªà¬•à­‚à¬³",
+        "descriptionEn":  "Migratory Terek Sandpiper probing shallow lagoon mudflats for crustaceans.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬‰à¬ªà¬•à­‚à¬³à¬°à­‡ à¬–à¬¾à¬¦à­à­Ÿ à¬…à¬¨à­à­±à­‡à¬·à¬£ à¬•à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/terek-sandpiper.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Sandpiper",
+                     "Migratory",
+                     "Chilika"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  18,
+        "key":  "kentish-plover-chilika",
+        "category":  "lake",
+        "titleEn":  "Kentish Plover on Lagoon Shore",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬•à­‚à¬³à¬°à­‡ à¬•à­‡à¬£à­à¬Ÿà¬¿à¬¸à­ à¬ªà­à¬²à­‹à¬­à¬°",
+        "locationEn":  "Chilika Sandspit, Puri",
+        "locationOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¬à¬¾à¬²à­à¬•à¬¾ à¬•à­‚à¬³, à¬ªà­à¬°à­€",
+        "descriptionEn":  "Kentish Plover resting along the sandy shoreline of Chilika Lagoon.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¬à¬¾à¬²à­à¬•à¬¾ à¬•à­‚à¬³à¬°à­‡ à¬•à­‡à¬£à­à¬Ÿà¬¿à¬¸à­ à¬ªà­à¬²à­‹à¬­à¬° à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/kentish-plover.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Plover",
+                     "Shorebird",
+                     "Chilika"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  19,
+        "key":  "northern-shoveler-chilika",
+        "category":  "lake",
+        "titleEn":  "Northern Shoveler on Chilika Waters",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬œà¬³à¬°à­‡ à¬¨à¬°à­à¬¦à¬°à­à¬£à­à¬£ à¬¶à­‹à¬­à­‡à¬²à¬° à¬¬à¬¤à¬•",
+        "locationEn":  "Nalabana, Chilika Lake",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£, à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "A winter migratory Northern Shoveler duck swimming across Chilika.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬°à­‡ à¬ªà¬¹à¬à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬¬à¬¤à¬•à¥¤",
+        "imageUrl":  "/images/gallery/northern-shoveler-chilika.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Duck",
+                     "Shoveler",
+                     "Chilika"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  20,
+        "key":  "black-tailed-godwit-chilika",
+        "category":  "lake",
+        "titleEn":  "Black-tailed Godwits at Chilika",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬°à­‡ à¬•à¬³à¬¾-à¬²à¬¾à¬žà­à¬œ à¬—à¬¡à­±à¬¿à¬Ÿà­",
+        "locationEn":  "Nalabana Sanctuary, Chilika",
+        "locationOr":  "à¬¨à¬³à¬¬à¬£ à¬…à¬­à­Ÿà¬¾à¬°à¬£à­à­Ÿ, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Long-billed Black-tailed Godwits wading together in Chilika\u0027s shallow wetlands.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬° à¬…à¬—à¬­à­€à¬° à¬œà¬³à¬°à­‡ à¬¬à¬¿à¬šà¬°à¬£ à¬•à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬—à¬¡à­±à¬¿à¬Ÿà­ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/black-tailed-godwit.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Godwit",
+                     "Nalabana",
+                     "Waders"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  21,
+        "key":  "purple-swamphen-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Purple Swamphen in Mangalajodi Reeds",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­‡ à¬¬à¬¾à¬‡à¬—à¬£à­€ à¬œà¬³à¬•à­à¬•à­à¬¡à¬¼à¬¾",
+        "locationEn":  "Mangalajodi, Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Vibrant Purple Swamphen stepping through aquatic vegetation in Mangalajodi.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬¨à¬³ à¬¬à¬£à¬°à­‡ à¬°à¬™à­à¬—à­€à¬¨ à¬¬à¬¾à¬‡à¬—à¬£à­€ à¬œà¬³à¬•à­à¬•à­à¬¡à¬¼à¬¾à¥¤",
+        "imageUrl":  "/images/gallery/purple-swamphen.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Swamphen",
+                     "Mangalajodi",
+                     "Wetlands"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to March"
+    },
+    {
+        "id":  22,
+        "key":  "northern-pintail-flight",
+        "category":  "lake",
+        "titleEn":  "Northern Pintail Taking Flight",
+        "titleOr":  "à¬‰à¬¡à¬¼à¬¨à­à¬¤à¬¾ à¬¨à¬°à­à¬¦à¬°à­à¬£à­à¬£ à¬ªà¬¿à¬£à­à¬Ÿà­‡à¬²à­",
+        "locationEn":  "Mangalajodi Wetlands, Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬†à¬°à­à¬¦à­à¬°à¬­à­‚à¬®à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "A graceful Northern Pintail lifting off from Mangalajodi\u0027s calm morning waters.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­ à¬‰à¬¡à¬¼à¬¿à¬¯à¬¾à¬‰à¬¥à¬¿à¬¬à¬¾ à¬¨à¬°à­à¬¦à¬°à­à¬£à­à¬£ à¬ªà¬¿à¬£à­à¬Ÿà­‡à¬²à­à¥¤",
+        "imageUrl":  "/images/gallery/northern-pintail-flight.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Pintail",
+                     "Flight",
+                     "Mangalajodi"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  23,
+        "key":  "glossy-ibis-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Glossy Ibis in Mangalajodi Marshes",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­‡ à¬—à­à¬²à¬¸à¬¿ à¬†à¬‡à¬¬à¬¿à¬¸à­",
+        "locationEn":  "Mangalajodi, Khordha",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾",
+        "descriptionEn":  "Iridescent Glossy Ibis foraging in the reed beds of Mangalajodi.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬†à¬°à­à¬¦à­à¬°à¬­à­‚à¬®à¬¿à¬°à­‡ à¬—à­à¬²à¬¸à¬¿ à¬†à¬‡à¬¬à¬¿à¬¸à­ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/glossy-ibis.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Ibis",
+                     "Mangalajodi",
+                     "Birding"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  24,
+        "key":  "yellow-bittern-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Yellow Bittern Among Wetland Reeds",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬¨à¬³ à¬¬à¬£à¬°à­‡ à¬¹à¬³à¬¦à¬¿à¬† à¬¬à¬¿à¬Ÿà¬°à­à¬£à­à¬£",
+        "locationEn":  "Mangalajodi, Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "A camouflaged Yellow Bittern perched delicately on wetland reeds.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬¨à¬³ à¬¬à¬£à¬°à­‡ à¬²à­à¬šà¬¿ à¬°à¬¹à¬¿à¬¥à¬¿à¬¬à¬¾ à¬¹à¬³à¬¦à¬¿à¬† à¬¬à¬¿à¬Ÿà¬°à­à¬£à­à¬£ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/yellow-bittern.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Bittern",
+                     "Mangalajodi",
+                     "Reeds"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to March"
+    },
+    {
+        "id":  25,
+        "key":  "grey-headed-lapwing-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Grey-headed Lapwing at Mangalajodi",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­‡ à¬§à­‚à¬¸à¬°-à¬®à­à¬£à­à¬¡ à¬Ÿà¬¿à¬Ÿà¬¿à¬¹à¬¿ à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Mangalajodi Wetlands, Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Grey-headed Lapwing wading in the shallow grassy margins of Mangalajodi.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬•à­‚à¬³à¬°à­‡ à¬¬à¬¿à¬šà¬°à¬£ à¬•à¬°à­à¬¥à¬¿à¬¬à¬¾ à¬Ÿà¬¿à¬Ÿà¬¿à¬¹à¬¿ à¬ªà¬•à­à¬·à­€à¥¤",
+        "imageUrl":  "/images/gallery/grey-headed-lapwing.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Lapwing",
+                     "Mangalajodi",
+                     "Waders"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  26,
+        "key":  "northern-shoveler-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Northern Shoveler Pair at Mangalajodi",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬°à­‡ à¬¶à­‹à¬­à­‡à¬²à¬° à¬¯à­‹à¬¡à¬¼à¬¿",
+        "locationEn":  "Mangalajodi, Northern Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Pair of Northern Shovelers resting in calm wetland waters.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬¶à¬¾à¬¨à­à¬¤ à¬œà¬³à¬°à­‡ à¬¬à¬¿à¬¶à­à¬°à¬¾à¬® à¬¨à­‡à¬‰à¬¥à¬¿à¬¬à¬¾ à¬¬à¬¤à¬• à¬¯à­‹à¬¡à¬¼à¬¿à¥¤",
+        "imageUrl":  "/images/gallery/northern-shoveler-mangalajodi.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Shoveler",
+                     "Mangalajodi",
+                     "Ducks"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  27,
+        "key":  "garganey-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Garganey Duck in Winter Plumage",
+        "titleOr":  "à¬¶à­€à¬¤à¬¦à¬¿à¬¨à¬¿à¬† à¬—à¬¾à¬°à­à¬—à¬¾à¬¨à¬¿ à¬¬à¬¤à¬•",
+        "locationEn":  "Mangalajodi, Chilika Lake",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "A migratory Garganey duck photographed in Mangalajodi\u0027s freshwater marshes.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬°à­‡ à¬¬à¬¿à¬¦à­‡à¬¶à­€ à¬—à¬¾à¬°à­à¬—à¬¾à¬¨à¬¿ à¬¬à¬¤à¬•à¥¤",
+        "imageUrl":  "/images/gallery/garganey-duck.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Garganey",
+                     "Duck",
+                     "Mangalajodi"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  28,
+        "key":  "indian-pond-heron-mangalajodi",
+        "category":  "lake",
+        "titleEn":  "Indian Pond Heron in Shallow Waters",
+        "titleOr":  "à¬…à¬—à¬­à­€à¬° à¬œà¬³à¬°à­‡ à¬¬à¬— à¬ªà¬•à­à¬·à­€",
+        "locationEn":  "Mangalajodi, Chilika",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "An Indian Pond Heron patiently stalking fish in the reed beds of Chilika.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬° à¬¨à¬³ à¬¬à¬£à¬°à­‡ à¬®à¬¾à¬› à¬¶à¬¿à¬•à¬¾à¬° à¬…à¬ªà­‡à¬•à­à¬·à¬¾à¬°à­‡ à¬¥à¬¿à¬¬à¬¾ à¬¬à¬—à¥¤",
+        "imageUrl":  "/images/gallery/indian-pond-heron.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Heron",
+                     "Mangalajodi",
+                     "Wetlands"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "Year-round"
+    },
+    {
+        "id":  29,
+        "key":  "mangalajodi-marsh-expanse",
+        "category":  "lake",
+        "titleEn":  "Mangalajodi Wetland Horizon",
+        "titleOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿ à¬†à¬°à­à¬¦à­à¬°à¬­à­‚à¬®à¬¿à¬° à¬¬à¬¿à¬¸à­à¬¤à­€à¬°à­à¬£à­à¬£ à¬¦à­ƒà¬¶à­à­Ÿ",
+        "locationEn":  "Mangalajodi, Khordha",
+        "locationOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾",
+        "descriptionEn":  "Lush green reed islands and calm waterways forming Mangalajodi\u0027s bird haven.",
+        "descriptionOr":  "à¬®à¬™à­à¬—à¬³à¬¾à¬¯à­‹à¬¡à¬¼à¬¿à¬° à¬¸à¬¬à­à¬œ à¬¨à¬³ à¬¬à¬£ à¬“ à¬¶à¬¾à¬¨à­à¬¤ à¬œà¬³à¬ªà¬¥à¥¤",
+        "imageUrl":  "/images/gallery/mangalajodi-marsh.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Mangalajodi",
+                     "Marsh",
+                     "Wetlands"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to March"
+    },
+    {
+        "id":  30,
+        "key":  "chilika-birdseye-view",
+        "category":  "lake",
+        "titleEn":  "Aerial View of Chilika Lagoon",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬†à¬•à¬¾à¬¶à¬®à¬¾à¬°à­à¬— à¬¦à­ƒà¬¶à­à­Ÿ",
+        "locationEn":  "Chilika Lake, Odisha",
+        "locationOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦, à¬“à¬¡à¬¼à¬¿à¬¶à¬¾",
+        "descriptionEn":  "A sweeping bird\u0027s-eye view of Chilika\u0027s islands, sandbars, and turquoise lagoon.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬¦à­à­±à­€à¬ªà¬ªà­à¬žà­à¬œ à¬“ à¬¨à­€à¬³ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¬° à¬¬à¬¿à¬¹à¬™à­à¬—à¬® à¬¦à­ƒà¬¶à­à­Ÿà¥¤",
+        "imageUrl":  "/images/gallery/chilika-birdseye.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Aerial",
+                     "Chilika Lake",
+                     "Lagoon"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  31,
+        "key":  "chilika-north-sector",
+        "category":  "lake",
+        "titleEn":  "Northern Chilika Lagoon Waters",
+        "titleOr":  "à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬œà¬³à¬°à¬¾à¬¶à¬¿",
+        "locationEn":  "Northern Sector, Chilika",
+        "locationOr":  "à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Expansive northern waters of Chilika fed by the Daya and Bhargavi rivers.",
+        "descriptionOr":  "à¬¦à­Ÿà¬¾ à¬“ à¬­à¬¾à¬°à­à¬—à¬¬à­€ à¬¨à¬¦à­€ à¬œà¬³à¬°à­‡ à¬¸à¬®à­ƒà¬¦à­à¬§ à¬‰à¬¤à­à¬¤à¬° à¬šà¬¿à¬²à¬¿à¬•à¬¾à¥¤",
+        "imageUrl":  "/images/gallery/chilika-north.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Northern Chilika",
+                     "Lake",
+                     "Estuary"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  32,
+        "key":  "chilika-panorama-vista",
+        "category":  "lake",
+        "titleEn":  "Chilika Lake \u0026 Distant Hills Panorama",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬“ à¬ªà¬¾à¬¹à¬¾à¬¡à¬¼à¬° à¬®à¬¨à­‹à¬°à¬® à¬¦à­ƒà¬¶à­à­Ÿ",
+        "locationEn":  "Chilika Lagoon, Odisha",
+        "locationOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦, à¬“à¬¡à¬¼à¬¿à¬¶à¬¾",
+        "descriptionEn":  "Panoramic view of Chilika\u0027s shimmering waters bordered by coastal hills.",
+        "descriptionOr":  "à¬ªà¬¾à¬¹à¬¾à¬¡à¬¼ à¬˜à­‡à¬°à¬¾ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬¬à¬¿à¬¸à­à¬¤à­€à¬°à­à¬£à­à¬£ à¬œà¬³à¬°à¬¾à¬¶à¬¿à¥¤",
+        "imageUrl":  "/images/gallery/chilika-panorama.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Panorama",
+                     "Chilika Lake",
+                     "Hills"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  33,
+        "key":  "kalijai-temple",
+        "category":  "temple",
+        "titleEn":  "Maa Kalijai Temple",
+        "titleOr":  "à¬®à¬¾\u0027 à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬®à¬¨à­à¬¦à¬¿à¬°",
+        "locationEn":  "Kalijai Island, Chilika Lake",
+        "locationOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ª, à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "Perched on a scenic rocky island in the heart of Chilika Lagoon, Maa Kalijai Temple is one of Odisha\u0027s most iconic spiritual and tourist destinations.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦à¬° à¬®à¬§à­à­Ÿà¬­à¬¾à¬—à¬°à­‡ à¬¥à¬¿à¬¬à¬¾ à¬à¬• à¬¸à­à¬¨à­à¬¦à¬° à¬¦à­à­±à­€à¬ªà¬°à­‡ à¬…à¬¬à¬¸à­à¬¥à¬¿à¬¤ à¬®à¬¾\u0027 à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬®à¬¨à­à¬¦à¬¿à¬°à¥¤",
+        "imageUrl":  "/images/gallery/kalijai-temple.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Kalijai Island",
+                     "Tourist Destination",
+                     "Heritage"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  34,
+        "key":  "kalijai-water-ghat",
+        "category":  "temple",
+        "titleEn":  "Kalijai Island Boat Ghat \u0026 Shrine",
+        "titleOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ª à¬¬à­‹à¬Ÿà­ à¬˜à¬¾à¬Ÿ à¬“ à¬®à¬¨à­à¬¦à¬¿à¬°",
+        "locationEn":  "Kalijai Island, Chilika",
+        "locationOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ª, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Colorful country boats dock along the stone steps of Kalijai Island, welcoming pilgrims and eco-tourists arriving from Barkul and Balugaon.",
+        "descriptionOr":  "à¬¬à¬¡à¬¼à¬•à­à¬³ à¬“ à¬¬à¬¾à¬²à­à¬—à¬¾à¬à¬°à­ à¬†à¬¸à­à¬¥à¬¿à¬¬à¬¾ à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬•à¬®à¬¾à¬¨à­‡ à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ªà¬° à¬ªà¬¥à¬° à¬˜à¬¾à¬Ÿà¬°à­‡ à¬“à¬¹à­à¬²à¬¾à¬‡à¬¥à¬¾à¬¨à­à¬¤à¬¿à¥¤",
+        "imageUrl":  "/images/gallery/kalijai-ghat.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Kalijai",
+                     "Boat Ghat",
+                     "Tourist Destination"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "November to February"
+    },
+    {
+        "id":  35,
+        "key":  "alarnath-temple",
+        "category":  "temple",
+        "titleEn":  "Alarnath Temple, Brahmagiri",
+        "titleOr":  "à¬…à¬²à¬¾à¬°à¬¨à¬¾à¬¥ à¬®à¬¨à­à¬¦à¬¿à¬°, à¬¬à­à¬°à¬¹à­à¬®à¬—à¬¿à¬°à¬¿",
+        "locationEn":  "Brahmagiri (Near Chilika), Puri",
+        "locationOr":  "à¬¬à­à¬°à¬¹à­à¬®à¬—à¬¿à¬°à¬¿, à¬ªà­à¬°à­€ à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "A historic 11th-century Kalinga-style stone temple dedicated to Lord Alarnath (Vishnu), located near the eastern shores of Chilika Lake.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬‰à¬ªà¬•à­‚à¬³ à¬¬à­à¬°à¬¹à­à¬®à¬—à¬¿à¬°à¬¿à¬ à¬¾à¬°à­‡ à¬…à¬¬à¬¸à­à¬¥à¬¿à¬¤ à¬ªà­à¬°à¬¸à¬¿à¬¦à­à¬§ à¬ªà­à¬°à¬¾à¬šà­€à¬¨ à¬…à¬²à¬¾à¬°à¬¨à¬¾à¬¥ à¬®à¬¨à­à¬¦à¬¿à¬°à¥¤",
+        "imageUrl":  "/images/gallery/alarnath-temple.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Kalinga Architecture",
+                     "Brahmagiri",
+                     "Tourist Destination"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "May to July \u0026 Winter"
+    },
+    {
+        "id":  36,
+        "key":  "parikud-island",
+        "category":  "temple",
+        "titleEn":  "Parikud Island \u0026 Eastern Shore",
+        "titleOr":  "à¬ªà¬¾à¬°à¬¿à¬•à­à¬¦ à¬¦à­à­±à­€à¬ª à¬“ à¬ªà­‚à¬°à­à¬¬ à¬‰à¬ªà¬•à­‚à¬³",
+        "locationEn":  "Parikud, Puri District",
+        "locationOr":  "à¬ªà¬¾à¬°à¬¿à¬•à­à¬¦, à¬ªà­à¬°à­€ à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "A serene group of islands separating Chilika Lagoon from the Bay of Bengal, famous for heritage palaces and coastal ferry crossings.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬“ à¬¬à¬™à­à¬—à­‹à¬ªà¬¸à¬¾à¬—à¬° à¬®à¬§à­à­Ÿà¬°à­‡ à¬…à¬¬à¬¸à­à¬¥à¬¿à¬¤ à¬¸à­à¬¨à­à¬¦à¬° à¬ªà¬¾à¬°à¬¿à¬•à­à¬¦ à¬¦à­à­±à­€à¬ªà¬ªà­à¬žà­à¬œà¥¤",
+        "imageUrl":  "/images/gallery/parikud-island.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Parikud",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  37,
+        "key":  "kalijai-island-view",
+        "category":  "temple",
+        "titleEn":  "Kalijai Island Sanctuary Panorama",
+        "titleOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ªà¬° à¬®à¬¨à­‹à¬°à¬® à¬¦à­ƒà¬¶à­à­Ÿ",
+        "locationEn":  "Central Chilika Lagoon",
+        "locationOr":  "à¬®à¬§à­à­Ÿ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "Approaching Kalijai Island by boat across the shimmering blue lagoon with Eastern Ghats hills rising in the distance.",
+        "descriptionOr":  "à¬¨à­€à¬³ à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬œà¬³à¬°à¬¾à¬¶à¬¿ à¬®à¬§à­à­Ÿà¬°à­‡ à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ªà¬° à¬¦à­ƒà¬¶à­à­Ÿà¥¤",
+        "imageUrl":  "/images/gallery/kalijai-island.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Kalijai",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  38,
+        "key":  "balugaon-waterfront",
+        "category":  "temple",
+        "titleEn":  "Balugaon Eco-Tourism Jetty",
+        "titleOr":  "à¬¬à¬¾à¬²à­à¬—à¬¾à¬ à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬¨ à¬˜à¬¾à¬Ÿ",
+        "locationEn":  "Balugaon, Khordha District",
+        "locationOr":  "à¬¬à¬¾à¬²à­à¬—à¬¾à¬, à¬–à­‹à¬°à­à¬¦à­à¬§à¬¾ à¬œà¬¿à¬²à­à¬²à¬¾",
+        "descriptionEn":  "A bustling gateway to Chilika\u0027s island destinations, connecting travelers to Kalijai Temple, Nalabana, and Honeymoon Island.",
+        "descriptionOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬“ à¬¨à¬³à¬¬à¬£ à¬¯à¬¿à¬¬à¬¾ à¬ªà¬¾à¬‡à¬ à¬¬à¬¾à¬²à­à¬—à¬¾à¬ à¬ªà­à¬°à¬®à­à¬– à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬¨ à¬•à­‡à¬¨à­à¬¦à­à¬°à¥¤",
+        "imageUrl":  "/images/gallery/balugaon-chilika.jpg",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "tags":  [
+                     "Balugaon",
+                     "Tourist Destination",
+                     "Jetty"
+                 ],
+        "featured":  false,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  39,
+        "key":  "chilika-dinosaur-island",
+        "category":  "temple",
+        "titleEn":  "Honeymoon Island Rocky Shore \u0026 Statue",
+        "titleOr":  "à¬¹à¬¨à¬¿à¬®à­à¬¨à­ à¬¦à­à­±à­€à¬ª, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "locationEn":  "Rambha Sector, Chilika Lake",
+        "locationOr":  "à¬°à¬®à­à¬­à¬¾, à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦",
+        "descriptionEn":  "Scenic granite boulder island in southern Chilika featuring coastal views and eco-tourism stops.",
+        "descriptionOr":  "à¬¦à¬•à­à¬·à¬¿à¬£ à¬šà¬¿à¬²à¬¿à¬•à¬¾à¬° à¬®à¬¨à­‹à¬°à¬® à¬¦à­à­±à­€à¬ª à¬“ à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬¨ à¬¸à­à¬¥à¬³à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-dinosaur-island.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Honeymoon Island",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  40,
+        "key":  "breakfast-island-beacon",
+        "category":  "temple",
+        "titleEn":  "Breakfast Island Beacon House",
+        "titleOr":  "à¬¬à­à¬°à­‡à¬•à¬«à¬¾à¬·à­à¬Ÿ à¬¦à­à­±à­€à¬ª à¬¬à¬¤à­€à¬˜à¬°",
+        "locationEn":  "Rambha Bay, Chilika Lake",
+        "locationOr":  "à¬°à¬®à­à¬­à¬¾ à¬‰à¬ªà¬¸à¬¾à¬—à¬°, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Historic pear-shaped island in Rambha Bay featuring the iconic beacon pillar surrounded by emerald lagoon waters.",
+        "descriptionOr":  "à¬°à¬®à­à¬­à¬¾ à¬‰à¬ªà¬¸à¬¾à¬—à¬°à¬°à­‡ à¬¥à¬¿à¬¬à¬¾ à¬à¬¤à¬¿à¬¹à¬¾à¬¸à¬¿à¬• à¬¬à­à¬°à­‡à¬•à¬«à¬¾à¬·à­à¬Ÿ à¬¦à­à­±à­€à¬ªà¥¤",
+        "imageUrl":  "/images/gallery/breakfast-island-beacon.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Breakfast Island",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  41,
+        "key":  "chilika-viewing-deck",
+        "category":  "temple",
+        "titleEn":  "Chilika Waterfront Viewing Deck \u0026 Gazebos",
+        "titleOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬¨ à¬­à¬¿à¬‰à¬‡à¬‚ à¬¡à­‡à¬•à­",
+        "locationEn":  "Barkul / Rambha Eco-Tourism Complex",
+        "locationOr":  "à¬¬à¬¡à¬¼à¬•à­à¬³ / à¬°à¬®à­à¬­à¬¾, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Lakeside promenade and shaded gazebos overlooking the tranquil waters and hills of Chilika Lagoon.",
+        "descriptionOr":  "à¬šà¬¿à¬²à¬¿à¬•à¬¾ à¬¹à­à¬°à¬¦ à¬•à­‚à¬³à¬°à­‡ à¬¨à¬¿à¬°à­à¬®à¬¿à¬¤ à¬ªà¬°à­à¬¯à­à­Ÿà¬Ÿà¬• à¬¬à¬¿à¬¶à­à¬°à¬¾à¬®à¬¸à­à¬¥à¬³à­€à¥¤",
+        "imageUrl":  "/images/gallery/chilika-viewing-deck.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Viewing Deck",
+                     "Barkul",
+                     "Tourist Destination"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  42,
+        "key":  "kalijai-aerial-view",
+        "category":  "temple",
+        "titleEn":  "Kalijai Island Aerial Panorama",
+        "titleOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ªà¬° à¬†à¬•à¬¾à¬¶à¬®à¬¾à¬°à­à¬— à¬¦à­ƒà¬¶à­à­Ÿ",
+        "locationEn":  "Kalijai Island, Chilika Lake",
+        "locationOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ª, à¬šà¬¿à¬²à¬¿à¬•à¬¾",
+        "descriptionEn":  "Aerial view of Kalijai Island shrine, floating boat jetty, and surrounding lagoon waters.",
+        "descriptionOr":  "à¬•à¬¾à¬³à­€à¬œà¬¾à¬ˆ à¬¦à­à­±à­€à¬ª à¬®à¬¨à­à¬¦à¬¿à¬° à¬“ à¬˜à¬¾à¬Ÿà¬° à¬†à¬•à¬¾à¬¶à¬®à¬¾à¬°à­à¬— à¬¦à­ƒà¬¶à­à­Ÿà¥¤",
+        "imageUrl":  "/images/gallery/kalijai-aerial-view.jpg",
+        "imageCredit":  "Photo: Chilika EcoWatch Community",
+        "tags":  [
+                     "Kalijai Island",
+                     "Aerial",
+                     "Tourist Destination"
+                 ],
+        "featured":  true,
+        "bestTimeToVisit":  "October to March"
+    },
+    {
+        "id":  43,
+        "category":  "temple",
+        "descriptionOr":  "ବାଲୁଗାଁ ଚିଲିକା କୂଳରେ ଥିବା ମନୋରମ ମାମୁଁ ଭଣଜା ପାହାଡ଼।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Scenic twin hills overlooking the Balugaon boat jetty and western Chilika Lagoon.",
+        "key":  "balugaon-mamu-bhanja",
+        "featured":  false,
+        "titleEn":  "Mamu Bhanja Hills, Balugaon",
+        "locationEn":  "Balugaon, Chilika Shore",
+        "locationOr":  "ବାଲୁଗାଁ, ଚିଲିକା",
+        "tags":  [
+                     "Balugaon",
+                     "Chilika",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ମାମୁଁ ଭଣଜା ପାହାଡ଼, ବାଲୁଗାଁ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/balugaon-mamu-bhanja.jpg"
+    },
+    {
+        "id":  44,
+        "category":  "temple",
+        "descriptionOr":  "ରମ୍ଭା ଉପସାଗର ପର୍ଯ୍ୟଟନ କେନ୍ଦ୍ର।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Tranquil southern bay of Chilika Lake known for island boat tours to Breakfast and Honeymoon Islands.",
+        "key":  "rambha-chilika-view",
+        "featured":  false,
+        "titleEn":  "Rambha Bay Eco-Tourism Shore",
+        "locationEn":  "Rambha, Ganjam Sector",
+        "locationOr":  "ରମ୍ଭା, ଗଞ୍ଜାମ",
+        "tags":  [
+                     "Rambha",
+                     "Chilika",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ରମ୍ଭା ଉପସାଗର ପର୍ଯ୍ୟଟନ ସ୍ଥଳୀ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/rambha-chilika-view.jpg"
+    },
+    {
+        "id":  45,
+        "category":  "temple",
+        "descriptionOr":  "ରାଜହଂସ ଦ୍ୱୀପର ଝାଉଁ ବଣ ଓ ସମୁଦ୍ର କୂଳ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Narrow sandbar bordered by Casuarina groves between Chilika Lagoon and the Bay of Bengal.",
+        "key":  "chilika-casuarina-shore",
+        "featured":  false,
+        "titleEn":  "Rajhans Casuarina Coastline",
+        "locationEn":  "Rajhans Island, Satapada",
+        "locationOr":  "ରାଜହଂସ ଦ୍ୱୀପ, ସାତପଡ଼ା",
+        "tags":  [
+                     "Rajhans",
+                     "Satapada",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ରାଜହଂସ ଝାଉଁ ବଣ ଉପକୂଳ",
+        "bestTimeToVisit":  "November to February",
+        "imageUrl":  "/images/gallery/chilika-casuarina-shore.jpg"
+    },
+    {
+        "id":  46,
+        "category":  "temple",
+        "descriptionOr":  "ଚିଲିକା ହ୍ରଦ କୂଳ ଦେଇ ଯାଇଥିବା ସୁନ୍ଦର ରେଳପଥ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Scenic eastern railway corridor skirting the shimmering shores of Chilika Lake.",
+        "key":  "chilika-train-vista",
+        "featured":  false,
+        "titleEn":  "Chilika Coastal Rail \u0026 Lagoon Vista",
+        "locationEn":  "Rambha - Chilika Corridor",
+        "locationOr":  "ରମ୍ଭା - ଚିଲିକା ଉପକୂଳ",
+        "tags":  [
+                     "Chilika",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଚିଲିକା ଉପକୂଳ ରେଳପଥ ଦୃଶ୍ୟ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-train-vista.jpg"
+    },
+    {
+        "id":  47,
+        "category":  "temple",
+        "descriptionOr":  "ବଡ଼କୁଳ ପର୍ଯ୍ୟଟନ କେନ୍ଦ୍ର ଓ ଜଳପଥ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Calm backwaters around Barkul OTDC Panthanivas, the main boarding point for Kalijai Island.",
+        "key":  "chilika-backwater",
+        "featured":  false,
+        "titleEn":  "Barkul Backwater \u0026 Boat Channels",
+        "locationEn":  "Barkul, Khordha District",
+        "locationOr":  "ବଡ଼କୁଳ, ଖୋର୍ଦ୍ଧା",
+        "tags":  [
+                     "Barkul",
+                     "Chilika",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ବଡ଼କୁଳ ଜଳପଥ ଓ ବୋଟିଂ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-backwater.jpg"
+    },
+    {
+        "id":  48,
+        "category":  "temple",
+        "descriptionOr":  "ମଧ୍ୟ ଚିଲିକାର ବରୁଣକୁଦା ଦ୍ୱୀପ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Quiet rocky island shore in central Chilika visited by pilgrims and boaters.",
+        "key":  "chilika-summer-shore",
+        "featured":  false,
+        "titleEn":  "Barunkuda Island Shoreline",
+        "locationEn":  "Barunkuda, Chilika Lake",
+        "locationOr":  "ବରୁଣକୁଦା, ଚିଲିକା",
+        "tags":  [
+                     "Barunkuda",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ବରୁଣକୁଦା ଦ୍ୱୀପ ଉପକୂଳ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-summer-shore.jpg"
+    },
+    {
+        "id":  49,
+        "category":  "temple",
+        "descriptionOr":  "ସାତପଡ଼ା ସମୁଦ୍ର ମୁହାଣ ପର୍ଯ୍ୟଟନ ସ୍ଥଳୀ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Golden sandbar destination at Satapada where Chilika Lagoon opens into the Bay of Bengal.",
+        "key":  "chilika-odisha-coast",
+        "featured":  false,
+        "titleEn":  "Chilika Sea Mouth Sandbar",
+        "locationEn":  "Satapada Sea Mouth, Puri",
+        "locationOr":  "ସାତପଡ଼ା ସମୁଦ୍ର ମୁହାଣ, ପୁରୀ",
+        "tags":  [
+                     "Sea Mouth",
+                     "Satapada",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଚିଲିକା ସମୁଦ୍ର ମୁହାଣ",
+        "bestTimeToVisit":  "November to February",
+        "imageUrl":  "/images/gallery/chilika-odisha-coast.jpg"
+    },
+    {
+        "id":  50,
+        "category":  "temple",
+        "descriptionOr":  "ଦକ୍ଷିଣ ଚିଲିକାର ସବୁଜ ସୋମୋଲୋ ଦ୍ୱୀପ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Lush forested island in southern Chilika offering panoramic views of the Eastern Ghats.",
+        "key":  "chilika-lake-view1",
+        "featured":  false,
+        "titleEn":  "Somolo Island Viewpoint",
+        "locationEn":  "Somolo Island, Rambha",
+        "locationOr":  "ସୋମୋଲୋ ଦ୍ୱୀପ, ରମ୍ଭା",
+        "tags":  [
+                     "Somolo Island",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ସୋମୋଲୋ ଦ୍ୱୀପ ଦୃଶ୍ୟ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-lake-view1.jpg"
+    },
+    {
+        "id":  51,
+        "category":  "temple",
+        "descriptionOr":  "ବଡ଼କୁଳ ପର୍ଯ୍ୟଟନ ବୋଟ୍ ଘାଟ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Busy tourist jetty at Barkul offering motorboat rides across Chilika Lagoon.",
+        "key":  "chilika-odisha-01",
+        "featured":  false,
+        "titleEn":  "Barkul Eco-Tourism Jetty",
+        "locationEn":  "Barkul, Chilika",
+        "locationOr":  "ବଡ଼କୁଳ, ଚିଲିକା",
+        "tags":  [
+                     "Barkul",
+                     "Jetty",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ବଡ଼କୁଳ ବୋଟ୍ ଜେଟି",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-01.jpg"
+    },
+    {
+        "id":  52,
+        "category":  "temple",
+        "descriptionOr":  "ରମ୍ଭା ନିକଟସ୍ଥ ପକ୍ଷୀ ଦ୍ୱୀପର ପ୍ରାକୃତିକ ପଥର।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Granite rock formations rising out of southern Chilika waters near Rambha.",
+        "key":  "chilika-odisha-02",
+        "featured":  false,
+        "titleEn":  "Birds Island Rocky Point",
+        "locationEn":  "Birds Island, Southern Chilika",
+        "locationOr":  "ପକ୍ଷୀ ଦ୍ୱୀପ, ଦକ୍ଷିଣ ଚିଲିକା",
+        "tags":  [
+                     "Birds Island",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ପକ୍ଷୀ ଦ୍ୱୀପ, ରମ୍ଭା",
+        "bestTimeToVisit":  "November to February",
+        "imageUrl":  "/images/gallery/chilika-odisha-02.jpg"
+    },
+    {
+        "id":  53,
+        "category":  "temple",
+        "descriptionOr":  "ସାତପଡ଼ା ଡଲଫିନ୍ ଦର୍ଶନ ପର୍ଯ୍ୟଟନ ସ୍ଥଳୀ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Popular boating point at Satapada for responsible Irrawaddy dolphin watching.",
+        "key":  "chilika-odisha-03",
+        "featured":  false,
+        "titleEn":  "Satapada Dolphin Watch Point",
+        "locationEn":  "Satapada, Chilika",
+        "locationOr":  "ସାତପଡ଼ା, ଚିଲିକା",
+        "tags":  [
+                     "Satapada",
+                     "Dolphin Point",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ସାତପଡ଼ା ଡଲଫିନ୍ ଦର୍ଶନ କେନ୍ଦ୍ର",
+        "bestTimeToVisit":  "November to February",
+        "imageUrl":  "/images/gallery/chilika-odisha-03.jpg"
+    },
+    {
+        "id":  54,
+        "category":  "temple",
+        "descriptionOr":  "ସାତପଡ଼ାରୁ ଜହ୍ନିକୁଦା ଫେରି ଯାତ୍ରା।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Scenic ferry route connecting Satapada to Janhikuda across the eastern channel of Chilika.",
+        "key":  "chilika-odisha-04",
+        "featured":  false,
+        "titleEn":  "Chilika Ferry Crossing",
+        "locationEn":  "Satapada - Janhikuda, Chilika",
+        "locationOr":  "ସାତପଡ଼ା - ଜହ୍ନିକୁଦା, ଚିଲିକା",
+        "tags":  [
+                     "Janhikuda",
+                     "Satapada",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଚିଲିକା ଫେରି ଘାଟ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-04.jpg"
+    },
+    {
+        "id":  55,
+        "category":  "temple",
+        "descriptionOr":  "ଦକ୍ଷିଣ ଚିଲିକାର ପ୍ରସିଦ୍ଧ ଘଣ୍ଟାଶିଳା ପାହାଡ଼।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Resonant rock hillock overlooking southern Chilika\u0027s tranquil waters.",
+        "key":  "chilika-odisha-05",
+        "featured":  false,
+        "titleEn":  "Ghantashila Hill \u0026 Lagoon Shore",
+        "locationEn":  "Ghantashila, Chilika",
+        "locationOr":  "ଘଣ୍ଟାଶିଳା, ଚିଲିକା",
+        "tags":  [
+                     "Ghantashila",
+                     "Rambha",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଘଣ୍ଟାଶିଳା ପାହାଡ଼, ଚିଲିକା",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-05.jpg"
+    },
+    {
+        "id":  56,
+        "category":  "temple",
+        "descriptionOr":  "ଚିଲିକାର ମନୋରମ ଦୁମକୁଡ଼ି ଦ୍ୱୀପ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Scenic island stretch in Chilika dotted with palm trees and calm anchorage points.",
+        "key":  "chilika-odisha-06",
+        "featured":  false,
+        "titleEn":  "Dumkudi Island Horizon",
+        "locationEn":  "Dumkudi, Chilika Lagoon",
+        "locationOr":  "ଦୁମକୁଡ଼ି, ଚିଲିକା",
+        "tags":  [
+                     "Chilika",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଦୁମକୁଡ଼ି ଦ୍ୱୀପ, ଚିଲିକା",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-06.jpg"
+    },
+    {
+        "id":  57,
+        "category":  "temple",
+        "descriptionOr":  "ଚିଲିକା ଉପକୂଳର ସୁନ୍ଦର ପର୍ଯ୍ୟଟନ ସ୍ଥଳୀ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Picturesque shoreline along Chilika visited during winter eco-tours.",
+        "key":  "chilika-odisha-07",
+        "featured":  false,
+        "titleEn":  "Kankana Sikha Shore",
+        "locationEn":  "Chilika Lagoon, Odisha",
+        "locationOr":  "ଚିଲିକା ହ୍ରଦ, ଓଡ଼ିଶା",
+        "tags":  [
+                     "Chilika",
+                     "Shoreline",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "କଙ୍କଣ ଶିଖା ଉପକୂଳ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-07.jpg"
+    },
+    {
+        "id":  58,
+        "category":  "temple",
+        "descriptionOr":  "ବଡ଼କୁଳରୁ କାଳୀଜାଈ ପର୍ଯ୍ୟଟନ ଜଳପଥ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Open lagoon waters along the tourist cruise route between Barkul and Kalijai.",
+        "key":  "chilika-odisha-08",
+        "featured":  false,
+        "titleEn":  "Chilika Cruise Route",
+        "locationEn":  "Central Chilika Lagoon",
+        "locationOr":  "ମଧ୍ୟ ଚିଲିକା ହ୍ରଦ",
+        "tags":  [
+                     "Cruise",
+                     "Barkul",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଚିଲିକା ଜଳଯାତ୍ରା ପଥ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-odisha-08.jpg"
+    },
+    {
+        "id":  59,
+        "category":  "temple",
+        "descriptionOr":  "ରମ୍ଭା ଉପସାଗରର ସୁନ୍ଦର ଦ୍ୱୀପ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Rocky promontory in Rambha Bay offering clear views of Chilika\u0027s southern islands.",
+        "key":  "chilika-dest-5",
+        "featured":  false,
+        "titleEn":  "Bhasra Munda Island Point",
+        "locationEn":  "Rambha Bay, Chilika",
+        "locationOr":  "ରମ୍ଭା ଉପସାଗର, ଚିଲିକା",
+        "tags":  [
+                     "Rambha",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଭସରା ମୁଣ୍ଡା ଦ୍ୱୀପ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-dest-5.jpg"
+    },
+    {
+        "id":  60,
+        "category":  "temple",
+        "descriptionOr":  "ଚିଲିକା ଦ୍ୱୀପ ଭ୍ରମଣ ପାଇଁ ବୋଟ୍ ଘାଟ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Traditional and tourist boats lined up for island excursions across Chilika.",
+        "key":  "chilika-dest-6",
+        "featured":  false,
+        "titleEn":  "Chilika Boat Tour Harbor",
+        "locationEn":  "Balugaon - Barkul, Chilika",
+        "locationOr":  "ବାଲୁଗାଁ - ବଡ଼କୁଳ, ଚିଲିକା",
+        "tags":  [
+                     "Boating",
+                     "Balugaon",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଚିଲିକା ପର୍ଯ୍ୟଟନ ବୋଟ୍ ବନ୍ଦର",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-dest-6.jpg"
+    },
+    {
+        "id":  61,
+        "category":  "temple",
+        "descriptionOr":  "ନଳବଣ ଅଭୟାରଣ୍ୟ ନିକଟସ୍ଥ ପର୍ଯ୍ୟଟନ ଜଳପଥ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Boat approach near Nalabana Sanctuary\u0027s outer boundary for eco-tourism observation.",
+        "key":  "chilika-dest-7",
+        "featured":  false,
+        "titleEn":  "Nalabana Watchtower Approach",
+        "locationEn":  "Core Chilika Sanctuary",
+        "locationOr":  "ନଳବଣ, ଚିଲିକା",
+        "tags":  [
+                     "Nalabana",
+                     "Eco-Tourism",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ନଳବଣ ପର୍ଯ୍ୟଟନ ପଥ",
+        "bestTimeToVisit":  "November to February",
+        "imageUrl":  "/images/gallery/chilika-dest-7.jpg"
+    },
+    {
+        "id":  62,
+        "category":  "temple",
+        "descriptionOr":  "ପାରିକୁଦ ନିକଟସ୍ଥ ଗୋପୀକୁଦା ଦ୍ୱୀପ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Tranquil eastern island stretch of Chilika near Parikud and Satapada.",
+        "key":  "chilika-dest-8",
+        "featured":  false,
+        "titleEn":  "Gopikuda Island Coast",
+        "locationEn":  "Eastern Chilika, Puri",
+        "locationOr":  "ପୂର୍ବ ଚିଲିକା, ପୁରୀ",
+        "tags":  [
+                     "Parikud",
+                     "Island",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ଗୋପୀକୁଦା ଦ୍ୱୀପ ଉପକୂଳ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-dest-8.jpg"
+    },
+    {
+        "id":  63,
+        "category":  "temple",
+        "descriptionOr":  "ବଡ଼କୁଳର ମନୋରମ ସୂର୍ଯ୍ୟାସ୍ତ ଦର୍ଶନ ସ୍ଥଳୀ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Evening viewpoint at Barkul where visitors gather to watch golden reflections over the lagoon.",
+        "key":  "chilika-dest-9",
+        "featured":  false,
+        "titleEn":  "Chilika Sunset Point, Barkul",
+        "locationEn":  "Barkul, Chilika Lake",
+        "locationOr":  "ବଡ଼କୁଳ, ଚିଲିକା",
+        "tags":  [
+                     "Barkul",
+                     "Sunset Point",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ବଡ଼କୁଳ ସୂର୍ଯ୍ୟାସ୍ତ ପଏଣ୍ଟ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-dest-9.jpg"
+    },
+    {
+        "id":  64,
+        "category":  "temple",
+        "descriptionOr":  "ରମ୍ଭା ପାନ୍ଥନିବାସ ନିକଟସ୍ଥ ଚିଲିକା କୂଳ।",
+        "imageCredit":  "Photo: Wikimedia Commons (CC BY-SA)",
+        "descriptionEn":  "Lakeside tourist promenade at Rambha overlooking Breakfast Island and distant hills.",
+        "key":  "chilika-dest-10",
+        "featured":  false,
+        "titleEn":  "Rambha Panthanivas Waterfront",
+        "locationEn":  "Rambha, Chilika Lake",
+        "locationOr":  "ରମ୍ଭା, ଚିଲିକା",
+        "tags":  [
+                     "Rambha",
+                     "Waterfront",
+                     "Tourist Destination"
+                 ],
+        "titleOr":  "ରମ୍ଭା ପାନ୍ଥନିବାସ ଉପକୂଳ",
+        "bestTimeToVisit":  "October to March",
+        "imageUrl":  "/images/gallery/chilika-dest-10.jpg"
+    }
+]

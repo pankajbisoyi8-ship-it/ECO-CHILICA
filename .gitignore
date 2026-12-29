@@ -1,0 +1,29 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+
+# Environment secrets (keep *.env.example!)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Uploaded / runtime files
+server/uploads/
+uploads/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# College report binaries (exclude from public source repo)
+document/
+*.docx
+*.pdf

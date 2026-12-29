@@ -1,0 +1,41 @@
+{
+  "total": 120,
+  "totalVerified": 98,
+  "totalResolved": 51,
+  "stations": 4,
+  "byStatus": {
+    "pending": 14,
+    "verified": 40,
+    "rejected": 6,
+    "in_progress": 9,
+    "resolved": 51
+  },
+  "byCategory": [
+    { "categoryId": 1, "nameEn": "Plastic waste", "nameOr": "ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟବସ୍ତୁ", "count": 42 },
+    { "categoryId": 2, "nameEn": "Water pollution", "nameOr": "ଜଳ ପ୍ରଦୂଷଣ", "count": 28 },
+    { "categoryId": 3, "nameEn": "Fish mortality", "nameOr": "ମାଛ ମଡ଼କ", "count": 12 },
+    { "categoryId": 4, "nameEn": "Illegal fishing / encroachment", "nameOr": "ବେଆଇନ ମାଛ ଧରା", "count": 18 },
+    { "categoryId": 5, "nameEn": "Invasive weeds", "nameOr": "ଦଳ ବୃଦ୍ଧି", "count": 11 },
+    { "categoryId": 6, "nameEn": "Wildlife sighting", "nameOr": "ବନ୍ୟଜନ୍ତୁ ଦର୍ଶନ", "count": 7 },
+    { "categoryId": 7, "nameEn": "Other", "nameOr": "ଅନ୍ୟାନ୍ୟ", "count": 2 }
+  ],
+  "byMonth": [
+    { "month": "2025-12", "count": 8 },
+    { "month": "2026-01", "count": 12 },
+    { "month": "2026-02", "count": 10 },
+    { "month": "2026-03", "count": 7 },
+    { "month": "2026-04", "count": 9 },
+    { "month": "2026-05", "count": 6 },
+    { "month": "2026-06", "count": 8 },
+    { "month": "2026-07", "count": 11 },
+    { "month": "2026-08", "count": 14 },
+    { "month": "2026-09", "count": 16 },
+    { "month": "2026-10", "count": 21 },
+    { "month": "2026-11", "count": 18 }
+  ],
+  "bySeverity": {
+    "low": 45,
+    "medium": 52,
+    "high": 23
+  }
+}

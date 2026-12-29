@@ -1,0 +1,50 @@
+[
+  {
+    "sortOrder": 1,
+    "titleEn": "Maintain 50m Distance from Dolphins",
+    "titleOr": "ଡଲଫିନଠାରୁ ୫୦ ମିଟର ଦୂରତା ବଜାୟ ରଖନ୍ତୁ",
+    "contentEn": "Never chase, encircle, or feed Irrawaddy dolphins. Instruct your boatman to idle the engine or switch to neutral when within 100 meters to protect dolphin echo-location.",
+    "contentOr": "ଡଲଫିନମାନଙ୍କୁ କେବେ ଗୋଡ଼ାନ୍ତୁ ନାହିଁ କି ଖାଦ୍ୟ ଦିଅନ୍ତୁ ନାହିଁ। ବୋଟ୍ ଇଞ୍ଜିନ୍ ଧୀର କରନ୍ତୁ ଯାହାଫଳରେ ସେମାନଙ୍କର ଶ୍ରବଣ ଶକ୍ତିରେ ବାଧା ଉପୁଜିବ ନାହିଁ।",
+    "icon": "ShieldCheck"
+  },
+  {
+    "sortOrder": 2,
+    "titleEn": "Zero Noise & No Drones near Nalabana Sanctuary",
+    "titleOr": "ପକ୍ଷୀ ଅଭୟାରଣ୍ୟ ନିକଟରେ ଶବ୍ଦ ଓ ଡ୍ରୋନ୍ ବାରଣ",
+    "contentEn": "Loud music, shouting, honking, and unmanned aerial drones are strictly forbidden in bird feeding and nesting zones. Flocking birds burned of energy cannot survive migration.",
+    "contentOr": "ଚଢେଇ ବସା ବାନ୍ଧୁଥିବା ଅଞ୍ଚଳରେ ଲାଉଡସ୍ପିକର୍, ପାଟିତୁଣ୍ଡ କିମ୍ବା ଡ୍ରୋନ୍ ବ୍ୟବହାର ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ।",
+    "icon": "VolumeX"
+  },
+  {
+    "sortOrder": 3,
+    "titleEn": "Strict Zero Single-Use Plastic Policy",
+    "titleOr": "ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟବସ୍ତୁ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ",
+    "contentEn": "Carry reusable stainless steel water bottles. Dispose of all plastic wrappers, gutkha packets, and bottles at shore waste bins. Plastic bags suffocate juvenile fish and birds.",
+    "contentOr": "ହ୍ରଦ ମଧ୍ୟକୁ ପ୍ଲାଷ୍ଟିକ୍ ବୋତଲ କିମ୍ବା ପଲିଥିନ୍ ଫିଙ୍ଗନ୍ତୁ ନାହିଁ। ନିଜ ଆବର୍ଜନା କୂଳରେ ଥିବା ଡଷ୍ଟବିନରେ ପକାନ୍ତୁ।",
+    "icon": "Trash"
+  },
+  {
+    "sortOrder": 4,
+    "titleEn": "Mandatory Life Jackets on All Boats",
+    "titleOr": "ନୌକା ଯାତ୍ରା ସମୟରେ ଲାଇଫ୍ ଜ୍ୟାକେଟ୍ ବାଧ୍ୟତାମୂଳକ",
+    "contentEn": "Before stepping onto any motorized or country boat, ensure every passenger is securely wearing an approved life jacket. Refuse to board overcrowded vessels.",
+    "contentOr": "ଡଙ୍ଗାରେ ଚଢ଼ିବା ପୂର୍ବରୁ ସଠିକ୍ ଲାଇଫ୍ ଜ୍ୟାକେଟ୍ ପିନ୍ଧନ୍ତୁ। ଅତ୍ୟଧିକ ଯାତ୍ରୀ ଥିବା ଡଙ୍ଗାରେ ଯାତ୍ରା କରନ୍ତୁ ନାହିଁ।",
+    "icon": "LifeBuoy"
+  },
+  {
+    "sortOrder": 5,
+    "titleEn": "Support Local Fisher & Artisan Cooperatives",
+    "titleOr": "ସ୍ଥାନୀୟ ମତ୍ସ୍ୟଜୀବୀ ଓ କାରିଗରଙ୍କୁ ସହଯୋଗ କରନ୍ତୁ",
+    "contentEn": "Hire authorized local boatmen, dine at community seafood stalls, purchase handicrafts from indigenous artisans, and respect the traditional fishing nets (khanda) laid in the lagoon.",
+    "contentOr": "ସ୍ଥାନୀୟ ବୋଟମ୍ୟାନ୍, ଘରୋଇ ହୋମଷ୍ଟେ ଏବଂ ମତ୍ସ୍ୟଜୀବୀଙ୍କ ଉତ୍ପାଦ କ୍ରୟ କରି ସେମାନଙ୍କ ଜୀବିକାକୁ ପ୍ରୋତ୍ସାହିତ କରନ୍ତୁ।",
+    "icon": "Users"
+  },
+  {
+    "sortOrder": 6,
+    "titleEn": "Report Violations & Pollution Safely",
+    "titleOr": "ବିପଦ ଦେଖିଲେ ସୁରକ୍ଷିତ ଭାବେ ରିପୋର୍ଟ କରନ୍ତୁ",
+    "contentEn": "If you witness illegal poaching, banned nylon nets, or oil spills, take photos from a safe distance. Do not confront violators directly. Use the EcoWatch report form.",
+    "contentOr": "କୌଣସି ବେଆଇନ କାର୍ଯ୍ୟକଳାପ ବା ପ୍ରଦୂଷଣ ଦେଖିଲେ ସୁରକ୍ଷିତ ଦୂରତାରୁ ଫଟୋ ଉଠାଇ ଇକୋୱାଚ୍ ୱେବସାଇଟରେ ରିପୋର୍ଟ କରନ୍ତୁ।",
+    "icon": "AlertOctagon"
+  }
+]

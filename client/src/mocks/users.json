@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. A. K. Rout (Chief Warden)",
+    "email": "admin@chilika.gov.in",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "S. Das (Field Verifier)",
+    "email": "verifier@chilika.gov.in",
+    "role": "verifier",
+    "isActive": true,
+    "createdAt": "2026-02-15T10:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "P. Mishra (Wildlife Ranger)",
+    "email": "ranger@chilika.gov.in",
+    "role": "verifier",
+    "isActive": true,
+    "createdAt": "2026-03-20T11:15:00.000Z"
+  }
+]

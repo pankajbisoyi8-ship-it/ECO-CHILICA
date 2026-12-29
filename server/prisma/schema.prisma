@@ -1,0 +1,283 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  admin
+  verifier
+}
+
+enum ReportStatus {
+  pending
+  verified
+  rejected
+  in_progress
+  resolved
+}
+
+enum Severity {
+  low
+  medium
+  high
+}
+
+enum LocationType {
+  dolphin_spot
+  bird_spot
+  island
+  viewpoint
+  village
+  other
+}
+
+enum SpeciesCategory {
+  dolphin
+  bird
+  fish
+  other
+}
+
+enum ListingType {
+  homestay
+  boat
+  guide
+  restaurant
+}
+
+enum ReadingSource {
+  manual
+  sensor
+}
+
+enum GalleryCategory {
+  lake
+  temple
+}
+
+model User {
+  id              Int               @id @default(autoincrement())
+  name            String
+  email           String            @unique
+  passwordHash    String
+  role            Role
+  isActive        Boolean           @default(true)
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  reportsHandled  Report[]
+  statusChanges   ReportStatusLog[]
+  readingsEntered WaterReading[]
+}
+
+model ReportCategory {
+  id          Int      @id @default(autoincrement())
+  nameEn      String   @unique
+  nameOr      String   @default("")
+  icon        String   @default("")
+  description String   @default("")
+  reports     Report[]
+}
+
+model Report {
+  id              Int               @id @default(autoincrement())
+  referenceCode   String            @unique
+  categoryId      Int
+  category        ReportCategory    @relation(fields: [categoryId], references: [id])
+  description     String
+  latitude        Decimal           @db.Decimal(9, 6)
+  longitude       Decimal           @db.Decimal(9, 6)
+  locationName    String?
+  reporterName    String?
+  reporterContact String?
+  status          ReportStatus      @default(pending)
+  severity        Severity?
+  adminNote       String?
+  handledById     Int?
+  handledBy       User?             @relation(fields: [handledById], references: [id], onDelete: SetNull)
+  photos          ReportPhoto[]
+  statusLog       ReportStatusLog[]
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+
+  @@index([status])
+  @@index([categoryId])
+  @@index([createdAt])
+}
+
+model ReportPhoto {
+  id       Int     @id @default(autoincrement())
+  reportId Int
+  report   Report  @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  url      String
+  publicId String?
+}
+
+model ReportStatusLog {
+  id          Int           @id @default(autoincrement())
+  reportId    Int
+  report      Report        @relation(fields: [reportId], references: [id], onDelete: Cascade)
+  oldStatus   ReportStatus?
+  newStatus   ReportStatus
+  changedById Int?
+  changedBy   User?         @relation(fields: [changedById], references: [id], onDelete: SetNull)
+  note        String?
+  changedAt   DateTime      @default(now())
+
+  @@index([reportId, changedAt])
+}
+
+model Location {
+  id            Int               @id @default(autoincrement())
+  key           String?           @unique @map("slug")
+  nameEn        String
+  nameOr        String            @default("")
+  type          LocationType
+  descriptionEn String
+  descriptionOr String            @default("")
+  latitude      Decimal           @db.Decimal(9, 6)
+  longitude     Decimal           @db.Decimal(9, 6)
+  bestSeason    String?
+  imageUrl      String?
+  imageCredit   String?
+  isActive      Boolean           @default(true)
+  species       SpeciesLocation[]
+  listings      Listing[]
+  stations      WaterStation[]
+
+  @@index([type])
+  @@index([isActive])
+}
+
+model Species {
+  id                 Int               @id @default(autoincrement())
+  key                String?           @unique @map("slug")
+  category           SpeciesCategory
+  nameEn             String
+  nameOr             String            @default("")
+  scientificName     String?
+  descriptionEn      String
+  descriptionOr      String            @default("")
+  season             String?
+  conservationStatus String?
+  imageUrl           String?
+  imagePosition      String?
+  imageCredit        String?
+  isActive           Boolean           @default(true)
+  locations          SpeciesLocation[]
+
+  @@index([category])
+  @@index([isActive])
+}
+
+model SpeciesLocation {
+  speciesId  Int
+  locationId Int
+  species    Species  @relation(fields: [speciesId], references: [id], onDelete: Cascade)
+  location   Location @relation(fields: [locationId], references: [id], onDelete: Cascade)
+
+  @@id([speciesId, locationId])
+}
+
+model Listing {
+  id          Int         @id @default(autoincrement())
+  type        ListingType
+  name        String
+  description String
+  locationId  Int?
+  location    Location?   @relation(fields: [locationId], references: [id], onDelete: SetNull)
+  address     String?
+  phone       String?
+  priceInfo   String?
+  latitude    Decimal?    @db.Decimal(9, 6)
+  longitude   Decimal?    @db.Decimal(9, 6)
+  imageUrl    String?
+  imageCredit String?
+  isVerified  Boolean     @default(false)
+  isActive    Boolean     @default(true)
+
+  @@index([type])
+  @@index([locationId])
+  @@index([isActive])
+}
+
+model Guideline {
+  id        Int    @id @default(autoincrement())
+  titleEn   String @unique
+  titleOr   String @default("")
+  contentEn String
+  contentOr String @default("")
+  icon      String @default("ShieldCheck")
+  sortOrder Int    @default(0)
+
+  @@index([sortOrder])
+}
+
+model GalleryPhoto {
+  id              Int             @id @default(autoincrement())
+  key             String?         @unique
+  category        GalleryCategory
+  titleEn         String
+  titleOr         String          @default("")
+  locationEn      String
+  locationOr      String          @default("")
+  descriptionEn   String          @default("")
+  descriptionOr   String          @default("")
+  imageUrl        String
+  imageCredit     String?
+  tags            String[]        @default([])
+  featured        Boolean         @default(false)
+  bestTimeToVisit String?
+  isActive        Boolean         @default(true)
+  createdAt       DateTime        @default(now())
+
+  @@index([category])
+  @@index([isActive])
+}
+
+model WaterStation {
+  id               Int            @id @default(autoincrement())
+  key              String?        @unique @map("slug")
+  stationCode      String?        @unique
+  name             String
+  sector           String?
+  monitoringAgency String?
+  sensorType       String?
+  healthScore      Int?
+  healthGrade      String?
+  locationId       Int?
+  location         Location?      @relation(fields: [locationId], references: [id], onDelete: SetNull)
+  latitude         Decimal        @db.Decimal(9, 6)
+  longitude        Decimal        @db.Decimal(9, 6)
+  isActive         Boolean        @default(true)
+  readings         WaterReading[]
+
+  @@index([locationId])
+  @@index([isActive])
+}
+
+model WaterReading {
+  id                 Int           @id @default(autoincrement())
+  stationId          Int
+  station            WaterStation  @relation(fields: [stationId], references: [id], onDelete: Cascade)
+  ph                 Decimal?      @db.Decimal(4, 2)
+  temperatureC       Decimal?      @db.Decimal(5, 2)
+  salinityPpt        Decimal?      @db.Decimal(5, 2)
+  turbidityNtu       Decimal?      @db.Decimal(7, 2)
+  dissolvedOxygenMgl Decimal?      @db.Decimal(5, 2)
+  secchiDepthCm      Decimal?      @db.Decimal(6, 2)
+  bodMgl             Decimal?      @db.Decimal(5, 2)
+  nitrateUmol        Decimal?      @db.Decimal(6, 2)
+  phosphateUmol      Decimal?      @db.Decimal(6, 2)
+  chlorophyllUgL     Decimal?      @db.Decimal(6, 2)
+  source             ReadingSource @default(manual)
+  sourceLabel        String?
+  enteredById        Int?
+  enteredBy          User?         @relation(fields: [enteredById], references: [id], onDelete: SetNull)
+  recordedAt         DateTime
+
+  @@index([stationId, recordedAt])
+}

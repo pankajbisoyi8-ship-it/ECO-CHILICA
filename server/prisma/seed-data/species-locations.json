@@ -1,0 +1,90 @@
+[
+  {
+    "speciesKey": "irrawaddy-dolphin",
+    "locationKey": "satapada"
+  },
+  {
+    "speciesKey": "irrawaddy-dolphin",
+    "locationKey": "sea-mouth"
+  },
+  {
+    "speciesKey": "greater-flamingo",
+    "locationKey": "nalabana"
+  },
+  {
+    "speciesKey": "greater-flamingo",
+    "locationKey": "mangalajodi"
+  },
+  {
+    "speciesKey": "bar-headed-goose",
+    "locationKey": "nalabana"
+  },
+  {
+    "speciesKey": "bar-headed-goose",
+    "locationKey": "mangalajodi"
+  },
+  {
+    "speciesKey": "white-bellied-sea-eagle",
+    "locationKey": "kalijai"
+  },
+  {
+    "speciesKey": "white-bellied-sea-eagle",
+    "locationKey": "rambha"
+  },
+  {
+    "speciesKey": "white-bellied-sea-eagle",
+    "locationKey": "satapada"
+  },
+  {
+    "speciesKey": "asian-openbill",
+    "locationKey": "mangalajodi"
+  },
+  {
+    "speciesKey": "asian-openbill",
+    "locationKey": "barkul"
+  },
+  {
+    "speciesKey": "chilika-mud-crab",
+    "locationKey": "satapada"
+  },
+  {
+    "speciesKey": "chilika-mud-crab",
+    "locationKey": "balugaon"
+  },
+  {
+    "speciesKey": "giant-tiger-prawn",
+    "locationKey": "satapada"
+  },
+  {
+    "speciesKey": "giant-tiger-prawn",
+    "locationKey": "sea-mouth"
+  },
+  {
+    "speciesKey": "giant-tiger-prawn",
+    "locationKey": "balugaon"
+  },
+  {
+    "speciesKey": "asian-seabass-bhetki",
+    "locationKey": "barkul"
+  },
+  {
+    "speciesKey": "asian-seabass-bhetki",
+    "locationKey": "balugaon"
+  },
+  {
+    "speciesKey": "northern-pintail",
+    "locationKey": "nalabana"
+  },
+  {
+    "speciesKey": "northern-pintail",
+    "locationKey": "mangalajodi"
+  },
+  {
+    "speciesKey": "spot-billed-pelican",
+    "locationKey": "nalabana"
+  },
+  {
+    "speciesKey": "spot-billed-pelican",
+    "locationKey": "rambha"
+  }
+]

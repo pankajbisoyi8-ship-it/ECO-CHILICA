@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "nameEn": "Plastic waste",
+    "nameOr": "ପ୍ଲାଷ୍ଟିକ୍ ବର୍ଜ୍ୟବସ୍ତୁ",
+    "icon": "Trash2",
+    "description": "Plastic bottles, bags, nets or debris affecting lagoon ecology"
+  },
+  {
+    "id": 2,
+    "nameEn": "Water pollution",
+    "nameOr": "ଜଳ ପ୍ରଦୂଷଣ",
+    "icon": "Droplets",
+    "description": "Oil spills, chemical discharge, murky runoff or foul smell"
+  },
+  {
+    "id": 3,
+    "nameEn": "Fish mortality",
+    "nameOr": "ମାଛ ମଡ଼କ",
+    "icon": "FishOff",
+    "description": "Dead fish or aquatic species floating in significant numbers"
+  },
+  {
+    "id": 4,
+    "nameEn": "Illegal fishing / encroachment",
+    "nameOr": "ବେଆଇନ ମାଛ ଧରା / ଜବରଦଖଲ",
+    "icon": "AlertTriangle",
+    "description": "Use of banned fine-mesh nets, zero-nets, or unauthorized enclosures"
+  },
+  {
+    "id": 5,
+    "nameEn": "Invasive weeds",
+    "nameOr": "ଦଳ / ଅନାବନା ଘାସ ବୃଦ୍ଧି",
+    "icon": "Leaf",
+    "description": "Severe infestation of water hyacinth or choked navigational channels"
+  },
+  {
+    "id": 6,
+    "nameEn": "Wildlife sighting",
+    "nameOr": "ବନ୍ୟଜନ୍ତୁ ଦର୍ଶନ / ସହାୟତା",
+    "icon": "Compass",
+    "description": "Stranded dolphin, rare migratory birds, or injured wildlife"
+  },
+  {
+    "id": 7,
+    "nameEn": "Other environmental concern",
+    "nameOr": "ଅନ୍ୟାନ୍ୟ ପରିବେଶ ସମସ୍ୟା",
+    "icon": "HelpCircle",
+    "description": "Erosion, illegal construction, or other lake conservation issues"
+  }
+]
