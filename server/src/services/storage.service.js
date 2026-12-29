@@ -3,6 +3,7 @@ const path = require('path');
 const crypto = require('crypto');
 const cloudinary = require('cloudinary').v2;
 const env = require('../config/env');
+const ApiError = require('../utils/apiError');
 
 const LOCAL_UPLOAD_ROOT = path.resolve(__dirname, '../../uploads');
 
@@ -75,6 +76,12 @@ async function uploadImage(file, folder = 'chilika/reports') {
   const safeFolder = sanitizeFolder(folder);
   if (env.hasCloudinary) {
     return uploadToCloudinary(file.buffer, safeFolder);
+  }
+  if (process.env.VERCEL) {
+    throw new ApiError(
+      503,
+      'Cloud image storage is not configured. Set CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, and CLOUDINARY_API_SECRET in Vercel environment variables.'
+    );
   }
   return uploadToLocalDisk(file, safeFolder);
 }

@@ -20,8 +20,8 @@ app.use(
   })
 );
 
-// CORS allowlist
-const allowedOrigins = new Set(env.CLIENT_ORIGINS);
+// CORS allowlist (normalize trailing slashes so Vercel origins always match)
+const allowedOrigins = new Set(env.CLIENT_ORIGINS.map((o) => o.replace(/\/+$/, '')));
 if (!env.isProduction) {
   allowedOrigins.add('http://localhost:3000');
   allowedOrigins.add('http://localhost:5173');
@@ -34,7 +34,8 @@ app.use(
     origin(origin, callback) {
       // Allow server-to-server, Postman, and curl requests (no Origin header)
       if (!origin) return callback(null, true);
-      if (allowedOrigins.has(origin)) return callback(null, true);
+      const normalized = origin.replace(/\/+$/, '');
+      if (allowedOrigins.has(normalized)) return callback(null, true);
       return callback(new Error(`CORS blocked for origin: ${origin}`));
     },
     credentials: true,
@@ -58,6 +59,9 @@ app.use('/api/v1', globalLimiter);
 
 // API v1 routes
 app.use('/api/v1', apiRoutes);
+
+// Ignore browser favicon probes cleanly
+app.get('/favicon.ico', (req, res) => res.status(204).end());
 
 // Root info endpoint
 app.get('/', (req, res) => {

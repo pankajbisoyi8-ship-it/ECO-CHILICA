@@ -1,8 +1,17 @@
 const { PrismaClient } = require('@prisma/client');
 const env = require('./env');
 
-const prisma = new PrismaClient({
-  log: env.isProduction ? ['error', 'warn'] : ['error', 'warn'],
-});
+// Reuse PrismaClient across serverless warm invocations (e.g. Vercel)
+const globalForPrisma = globalThis;
+
+const prisma =
+  globalForPrisma.__chilikaPrisma ||
+  new PrismaClient({
+    log: env.isProduction ? ['error'] : ['error', 'warn'],
+  });
+
+if (!env.isProduction || process.env.VERCEL) {
+  globalForPrisma.__chilikaPrisma = prisma;
+}
 
 module.exports = prisma;
